@@ -1,0 +1,16 @@
+# 本地配置与密钥，永远不要提交
+secrets.h
+config.local.h
+.env
+*.local.*
+
+# 编译与工具缓存
+build/
+.cache/
+*.elf
+*.bin
+
+# 系统与编辑器文件
+.DS_Store
+Thumbs.db
+.vscode/
