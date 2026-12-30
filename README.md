@@ -1,6 +1,6 @@
 # 实验室环境监测系统
 
-基于 NodeMCU（ESP8266）的实验室环境监测项目。项目主页：https://hanxuan666.github.io/lab-env-monitor/采集空气温度、相对湿度和相对光照，经 Wi-Fi 与 MQTT 上报到研华 WISE-IoT 云平台，在看板上显示实时值、历史曲线和三维场景标签。
+基于 NodeMCU（ESP8266）的实验室环境监测项目。采集空气温度、相对湿度和相对光照，经 Wi-Fi 与 MQTT 上报到研华 WISE-IoT 云平台，在看板上显示实时值、历史曲线和三维场景标签。
 
 ![系统架构](docs/images/architecture.png)
 
